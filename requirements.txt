@@ -1,0 +1,8 @@
+# Python 3.11 dependencies for KuralNiti Streamlit Web Application
+# (No PyAudio or pygame required for the web version)
+streamlit>=1.40.0
+google-genai
+edge-tts
+gTTS
+SpeechRecognition
+
